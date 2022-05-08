@@ -38,5 +38,12 @@
   - [ ] Users can edit the flashcard, does not affect the code note
   - [ ] Users can study flashcards, flip card 
 
+<br>
+
+# Bonus
+
 ## 8. Collaborators
   - [ ] Users can add a collaborator to edit the same note
+
+## 9. Chrome Extension
+  - [ ] Users can save quick code notes via a chrome extension
