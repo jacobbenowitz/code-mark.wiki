@@ -1,4 +1,4 @@
-# Core Features
+# MVP Features
 
 ## 1. User Auth
   - [ ] Users can signup, login, and logout
@@ -40,7 +40,7 @@
 
 <br>
 
-# Bonus
+# Bonus Features
 
 ## 8. Collaborators
   - [ ] Users can add a collaborator to edit the same note

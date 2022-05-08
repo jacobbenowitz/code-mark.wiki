@@ -3,8 +3,8 @@
 **Live link:** [CodeMark Live](#)
 
 ## Wiki Contents:
-1. [Core features / MVPs](Core-Features.md)
-2. [Background and Overview](Background-And-Overview.md)
-3. [Technologies and Technical Challenges](Technologies.md)
-4. [Group Members and Work Breakdown](Work-Breakdown.md)
-5. [Wireframes and Mockups](Wireframes.md)
+1. [Core features / MVPs](https://github.com/jacobbenowitz/code-mark/wiki/Core-Features)
+2. [Background and Overview](https://github.com/jacobbenowitz/code-mark/wiki/Background-And-Overview)
+3. [Technologies and Technical Challenges](https://github.com/jacobbenowitz/code-mark/wiki/Technologies)
+4. [Group Members and Work Breakdown](https://github.com/jacobbenowitz/code-mark/wiki/Work-Breakdown)
+5. [Wireframes and Mockups](https://github.com/jacobbenowitz/code-mark/wiki/Wireframes)
