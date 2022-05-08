@@ -1,12 +1,12 @@
-Welcome to the code-mark wiki!
+# CodeMark Design Documents
 
-## Core features / MVPs
-## Background and Overview
-## Technologies and Technical Challenges
-## Group Members and Work Breakdown
-  - day-by-day breakdown for each individual
-## Wireframes and Mockups
+Live link: [CodeMark Live](#)
 
-## Bonus
-### Frontend routes and components
-### Backend routes
+## Wiki Contents:
+1. Core features / MVPs
+2. Background and Overview
+3. Technologies and Technical Challenges
+4. Group Members and Work Breakdown
+5. Wireframes and Mockups
+6. Frontend routes and components
+7. Backend routes
