@@ -17,14 +17,14 @@
 
 **Focus: Project Setup**
 
-| Task                   | Assignee       | Status     |
-| :--------------------- | :------------- | :--------- |
-| Submit Twitter Project | Entire team    | Incomplete |
-| Design Docs Complete   | Jacob          | Incomplete |
-| Wireframe and Mockups  | Jacob          | Incomplete |
-| Backend setup          | Johnny         | Incomplete |
-| User auth complete     | Jacob & Johnny | Incomplete |
-| Frontend setup - React | Jacob          | Incomplete |
+| Task                   | Assignee       | Status   |
+| :--------------------- | :------------- | :------- |
+| Submit Twitter Project | Entire team    | Complete |
+| Design Docs Complete   | Jacob          | Complete |
+| Wireframe and Mockups  | Jacob          | Complete |
+| Backend setup          | Johnny         | Complete |
+| User auth complete     | Jacob & Johnny | Complete |
+| Frontend setup - React | Jacob          | Complete |
 
 <br>
 
@@ -35,20 +35,21 @@
 | Task                        | Assignee      | Status     |
 | :-------------------------- | :------------ | :--------- |
 | Decide on web scrapper      | All           | Incomplete |
-| Mongo db setup              | Johnny        | Incomplete |
-| Backend routes              | Johnny        | Incomplete |
+| Mongo db setup              | Johnny        | Complete   |
+| Backend routes              | Johnny        | Complete   |
 | API Utils                   | Johnny        | Incomplete |
 | Actions & thunks            | Johnny        | Incomplete |
 | Reducers                    | Johnny        | Incomplete |
 | Error handling              | Johnny        | Incomplete |
-| Integrate CodeMirror 6      | Jacob         | Incomplete |
+| Integrate CodeMirror 6      | Jacob         | Complete   |
 | Integrate highlight.js      | Jacob         | Incomplete |
-| Note create form component  | Chris         | Incomplete |
+| Note create form component  | Chris         | Complete   |
 | Note edit form component    | Chris         | Incomplete |
 | Note show card component    | Jacob         | Incomplete |
 | Home page - user note index | Jacob         | Incomplete |
-| Session forms CSS           | Jacob & Chris | Incomplete |
+| Session forms CSS           | Jacob & Chris | Complete   |
 | Note error handling         | Entire team   | Incomplete |
+| Splash page                 | Chris         | Incomplete |
 
 <br>
 
@@ -56,21 +57,20 @@
 
 **Focus: Comments**
 
-| Task                                   | Assignee      | Status     |
-| :------------------------------------- | :------------ | :--------- |
-| Mongo db setup                         | Johnny        | Incomplete |
-| Backend routes                         | Johnny        | Incomplete |
-| API Utils                              | Johnny        | Incomplete |
-| Actions & thunks                       | Johnny        | Incomplete |
-| Reducers                               | Johnny        | Incomplete |
-| Error handling                         | Johnny        | Incomplete |
-| Comment form component                 | Chris         | Incomplete |
-| Comment view component                 | Chris         | Incomplete |
-| Integrate comments and notes component | Jacob         | Incomplete |
-| Splash page                            | Chris & Jacob | Incomplete |
-| Site header and footer                 | Jacob         | Incomplete |
-| Site-wide styles finalized             | Jacob         | Incomplete |
-| Integrate all components on home page  | Jacob         | Incomplete |
+| Task                                   | Assignee | Status     |
+| :------------------------------------- | :------- | :--------- |
+| Mongo db setup                         | Johnny   | Incomplete |
+| Backend routes                         | Johnny   | Incomplete |
+| API Utils                              | Johnny   | Incomplete |
+| Actions & thunks                       | Johnny   | Incomplete |
+| Reducers                               | Johnny   | Incomplete |
+| Error handling                         | Johnny   | Incomplete |
+| Comment form component                 | Chris    | Incomplete |
+| Comment view component                 | Chris    | Incomplete |
+| Integrate comments and notes component | Jacob    | Incomplete |
+| Site header and footer                 | Jacob    | Incomplete |
+| Site-wide styles finalized             | Jacob    | Incomplete |
+| Integrate all components on home page  | Jacob    | Incomplete |
 
 <br>
 
