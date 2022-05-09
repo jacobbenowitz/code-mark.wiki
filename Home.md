@@ -1,6 +1,6 @@
 # CodeMark Design Documents
 
-**Live link:** [CodeMark Live](#)
+**Live link:** [CodeMark Live]()
 
 ## Wiki Contents:
 1. [Core features / MVPs](https://github.com/jacobbenowitz/code-mark/wiki/Core-Features)
