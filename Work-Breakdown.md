@@ -28,39 +28,40 @@
 
 <br>
 
-### Monday, May 10th
+### Monday, May 9th
 
 **Focus: Code Notes**
 
-| Task                        | Assignee      | Status     |
-| :-------------------------- | :------------ | :--------- |
-| Decide on web scrapper      | All           | Incomplete |
-| Mongo db setup              | Johnny        | Complete   |
-| Backend routes              | Johnny        | Complete   |
-| API Utils                   | Johnny        | Incomplete |
-| Actions & thunks            | Johnny        | Incomplete |
-| Reducers                    | Johnny        | Incomplete |
-| Error handling              | Johnny        | Incomplete |
-| Integrate CodeMirror 6      | Jacob         | Complete   |
-| Integrate highlight.js      | Jacob         | Incomplete |
-| Note create form component  | Chris         | Complete   |
-| Note edit form component    | Chris         | Incomplete |
-| Note show card component    | Jacob         | Incomplete |
-| Home page - user note index | Jacob         | Incomplete |
-| Session forms CSS           | Jacob & Chris | Complete   |
-| Note error handling         | Entire team   | Incomplete |
-| Splash page                 | Chris         | Incomplete |
+| Task                        | Assignee      | Status          |
+| :-------------------------- | :------------ | :-------------- |
+| Mongo db setup              | Johnny        | Complete        |
+| Validations                 | Johnny        | Complete        |
+| Backend routes              | Johnny        | Complete        |
+| Error handling              | Johnny        | Complete        |
+| Note create form component  | Chris         | Complete        |
+| Integrate CodeMirror 6      | Jacob         | Complete        |
+| JS webscraper               | Johhny        | **In progress** |
+| API Utils                   | Jacob         | Complete        |
+| Actions & thunks            | Jacob         | Complete        |
+| Reducers                    | Jacob         | Complete        |
+| Home Page                   | Jacob         | **In progress** |
+| Note edit form component    | Jacob         | **In progress** |
+| Note show card component    | Jacob         | Complete        |
+| Home page - user note index | Jacob         | Complete        |
+| Session forms CSS           | Jacob & Chris | Complete        |
+| Note error handling         | Entire team   | **Incomplete**  |
+| Splash page                 | Chris         | **In progres**  |
 
 <br>
 
-### Tuesday, May 11th
+### Tuesday, May 10th
 
 **Focus: Comments**
 
 | Task                                   | Assignee | Status     |
 | :------------------------------------- | :------- | :--------- |
-| Mongo db setup                         | Johnny   | Incomplete |
-| Backend routes                         | Johnny   | Incomplete |
+| Backend routes                         | Johnny   | Complete   |
+| Validations                            | Johnny   | Complete   |
 | API Utils                              | Johnny   | Incomplete |
 | Actions & thunks                       | Johnny   | Incomplete |
 | Reducers                               | Johnny   | Incomplete |
@@ -74,13 +75,12 @@
 
 <br>
 
-### Wednesday, May 12th
+### Wednesday, May 11th
 
 **Focus: Discover and Home Feed**
 
 | Task                     | Assignee      | Status     |
 | :----------------------- | :------------ | :--------- |
-| Mongo db setup           | Johnny        | Incomplete |
 | Backend routes           | Johnny        | Incomplete |
 | API Utils                | Johnny        | Incomplete |
 | Actions & thunks         | Johnny        | Incomplete |
@@ -93,13 +93,12 @@
 
 <br>
 
-### Thursday, May 13th
+### Thursday, May 12th
 
 **Focus: Search and Tags**
 
 | Task                             | Assignee      | Status     |
 | :------------------------------- | :------------ | :--------- |
-| Mongo db setup                   | Johnny        | Incomplete |
 | Backend routes                   | Johnny        | Incomplete |
 | API Utils                        | Johnny        | Incomplete |
 | Actions & thunks                 | Johnny        | Incomplete |
@@ -114,13 +113,12 @@
 
 <br>
 
-### Friday, May 14th
+### Friday, May 13th
 
 **Focus: Likes and Follows**
 
 | Task                                   | Assignee | Status     |
 | :------------------------------------- | :------- | :--------- |
-| Mongo db setup                         | Johnny   | Incomplete |
 | Backend routes                         | Johnny   | Incomplete |
 | API Utils                              | Johnny   | Incomplete |
 | Actions & thunks                       | Johnny   | Incomplete |
