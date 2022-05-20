@@ -19,9 +19,20 @@
       },
     },
     user : [
-      '6279936bf422fe7e5b1abfb7',
-      '7879c58b3fc0fb3b179592e8',
-      '6f459e929a22896ee703f9889'
+      {
+        _id: "6279936bf422fe7e5b1abfb7",
+        codebody: "const methodName = (args) => {\n  console.log(args[1])\n}"
+        comments: ['f2f73426bf422fe7e5h1abab7'],
+        createdAt: "2022-05-09T22:19:23.495Z",
+        resources: [],
+        tags: ['javascript', 'event listeners'],
+        textdetails: "",
+        title: "",
+        updatedAt: "2022-05-09T22:19:23.495Z",
+        user: "62798ffd9c2ad8be9eb9c988",
+        __v: 0,
+      },
+      ... // array with all of the current user's notes 
     ],
     new : {
         _id: "6279936bf422fe7e5b1abfb7",
