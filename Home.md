@@ -3,7 +3,7 @@
 <img src='images/CodeMark_Logo.png' width="200">
 <br>
 
-**Live link:** [CodeMark Live](https://code-mark.herokuapp.com/#/)
+**Live:** [CodeMark Live](https://code-mark.herokuapp.com/#/)
 
 <br>
 
