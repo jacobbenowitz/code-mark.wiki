@@ -1,8 +1,13 @@
 # CodeMark Design Documents
 
+<img src='images/CodeMark_Logo.png' width="200">
+<br>
+
 **Live link:** [CodeMark Live](https://code-mark.herokuapp.com/#/)
 
-## Wiki Contents:
+<br>
+
+## Wiki Table of Contents:
 1. [Core features / MVPs](https://github.com/jacobbenowitz/code-mark/wiki/Core-Features)
 2. [Background and Overview](https://github.com/jacobbenowitz/code-mark/wiki/Background-And-Overview)
 3. [Technologies and Technical Challenges](https://github.com/jacobbenowitz/code-mark/wiki/Technologies)

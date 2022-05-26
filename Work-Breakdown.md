@@ -95,7 +95,7 @@
 
 ### Thursday, May 12th
 
-**Focus: Search and Tags**
+**Focus: Tags**
 
 | Task                             | Assignee      | Status     |
 | :------------------------------- | :------------ | :--------- |
@@ -108,7 +108,6 @@
 | Note tags component              | Chris         | Complete   |
 | Add tags to notes show component | Jacob         | Complete   |
 | Add tag filters to every page    | Jacob         | Complete   |
-| Search bar component             | Chris & Jacob | Incomplete |
 | Tags and search styling          | Chris & Jacob | Incomplete |
 
 <br>
