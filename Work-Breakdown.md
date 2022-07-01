@@ -22,7 +22,7 @@
 | Submit Twitter Project | Entire team    | Complete |
 | Design Docs Complete   | Jacob          | Complete |
 | Wireframe and Mockups  | Jacob          | Complete |
-| Backend setup          | Johnny         | Complete |`
+| Backend setup          | Johnny         | Complete | ` |
 | User auth complete     | Jacob & Johnny | Complete |
 | Frontend setup - React | Jacob          | Complete |
 
@@ -79,17 +79,17 @@
 
 **Focus: Discover and Home Feed**
 
-| Task                     | Assignee      | Status      |
-| :----------------------- | :------------ | :---------- |
-| Backend routes           | Johnny        | Complete    |
-| API Utils                | Johnny        | Complete    |
-| Actions & thunks         | Johnny        | Complete    |
-| Reducers                 | Johnny        | Complete    |
-| Error handling           | Johnny        | Complete    |
-| Discover feed component  | Chris & Jacob | Complete    |
-| Home feed component      | Chris & Jacob | Complete    |
-| Duplicate note component | Chris & Jacob | Complete    |
-| Page styling             | Chris         | In progress |
+| Task                     | Assignee      | Status   |
+| :----------------------- | :------------ | :------- |
+| Backend routes           | Johnny        | Complete |
+| API Utils                | Johnny        | Complete |
+| Actions & thunks         | Johnny        | Complete |
+| Reducers                 | Johnny        | Complete |
+| Error handling           | Johnny        | Complete |
+| Discover feed component  | Chris & Jacob | Complete |
+| Home feed component      | Chris & Jacob | Complete |
+| Duplicate note component | Chris & Jacob | Complete |
+| Page styling             | Chris         | Complete |
 
 <br>
 
@@ -97,18 +97,18 @@
 
 **Focus: Tags**
 
-| Task                             | Assignee      | Status     |
-| :------------------------------- | :------------ | :--------- |
-| Backend routes                   | Johnny        | Incomplete |
-| API Utils                        | Johnny        | Incomplete |
-| Actions & thunks                 | Johnny        | Incomplete |
-| Reducers                         | Johnny        | Incomplete |
-| Error handling                   | Johnny        | Incomplete |
-| Tag notes by language            | Jacob         | Complete   |
-| Note tags component              | Chris         | Complete   |
-| Add tags to notes show component | Jacob         | Complete   |
-| Add tag filters to every page    | Jacob         | Complete   |
-| Tags and search styling          | Chris & Jacob | Incomplete |
+| Task                             | Assignee      | Status   |
+| :------------------------------- | :------------ | :------- |
+| Backend routes                   | Johnny        | Complete |
+| API Utils                        | Johnny        | Complete |
+| Actions & thunks                 | Johnny        | Complete |
+| Reducers                         | Johnny        | Complete |
+| Error handling                   | Johnny        | Complete |
+| Tag notes by language            | Jacob         | Complete |
+| Note tags component              | Chris         | Complete |
+| Add tags to notes show component | Jacob         | Complete |
+| Add tag filters to every page    | Jacob         | Complete |
+| Tags and search styling          | Chris & Jacob | Complete |
 
 <br>
 
@@ -116,14 +116,14 @@
 
 **Focus: Likes and Follows**
 
-| Task                                   | Assignee | Status     |
-| :------------------------------------- | :------- | :--------- |
-| Backend routes                         | Johnny   | Incomplete |
-| API Utils                              | Johnny   | Incomplete |
-| Actions & thunks                       | Johnny   | Incomplete |
-| Reducers                               | Johnny   | Incomplete |
-| Error handling                         | Johnny   | Incomplete |
-| Likes component                        | Jacob    | Incomplete |
-| Follows component                      | Chris    | Incomplete |
-| Show followed users notes in home feed | Jacob    | Incomplete |
-| Sort discover notes by likes           | Jacob    | Incomplete |
+| Task                                   | Assignee | Status   |
+| :------------------------------------- | :------- | :------- |
+| Backend routes                         | Johnny   | Complete |
+| API Utils                              | Johnny   | Complete |
+| Actions & thunks                       | Johnny   | Complete |
+| Reducers                               | Johnny   | Complete |
+| Error handling                         | Johnny   | Complete |
+| Likes component                        | Jacob    | Complete |
+| Follows component                      | Chris    | Complete |
+| Show followed users notes in home feed | Jacob    | Complete |
+| Sort discover notes by likes           | Jacob    | Complete |

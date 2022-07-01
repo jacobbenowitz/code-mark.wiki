@@ -1,9 +1,10 @@
 # CodeMark Design Documents
 
-<img src='images/CodeMark_Logo.png' width="200">
+<img src='images/codemark-logo-alt.svg' width="200">
+
 <br>
 
-**Live:** [CodeMark Live](https://code-mark.herokuapp.com/#/)
+### **Live: [CodeMark Live](https://code-mark.herokuapp.com/#/)**
 
 <br>
 
